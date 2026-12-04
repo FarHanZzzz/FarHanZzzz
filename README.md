@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/FarHanZzzz">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Data+Analysis+Intern+%40+Codveda+Technologies;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Hey I am Farhan We will be in touch" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Data+Analysis+Intern+%40+Codveda+Technologies;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Hey I am Farhan We will be in touch + letsss goo" alt="Typing SVG" />
   </a>
 </p>
 
