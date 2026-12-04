@@ -89,13 +89,6 @@ I'm a **Computer Science undergraduate at Independent University, Bangladesh (IU
 
 </div>
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/FarHanZzzz/FarHanZzzz/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" width="100%"/>
-</div>
 
 ---
 
